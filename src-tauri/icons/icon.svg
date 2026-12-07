@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<clipPath id="sq"><rect width="1024" height="1024" rx="229"/></clipPath>
+<filter id="rimBlur" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="drop" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#2a0a3a" flood-opacity=".35"/></filter>
+<filter id="softWhite" x="-30%" y="-30%" width="160%" height="170%">
+  <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#2a0a3a" flood-opacity=".3" result="drop"/>
+  <feOffset in="SourceAlpha" dy="-16" result="up"/><feComposite in="SourceAlpha" in2="up" operator="out" result="be"/>
+  <feGaussianBlur in="be" stdDeviation="12" result="beb"/>
+  <feFlood flood-color="var(--shade, #c86ad8)" flood-opacity=".45"/><feComposite in2="beb" operator="in"/><feComposite in2="SourceAlpha" operator="in" result="shade"/>
+  <feMerge><feMergeNode in="drop"/><feMergeNode in="shade"/></feMerge>
+</filter>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8ecff"/><stop offset="1" stop-color="#2f7bff"/></linearGradient>
+<filter id="bot" x="-30%" y="-30%" width="160%" height="170%">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="18" result="b"/><feOffset in="b" dy="14" result="ob"/>
+  <feFlood flood-color="#2a0a3a" flood-opacity=".3"/><feComposite in2="ob" operator="in" result="drop"/>
+  <feOffset in="SourceAlpha" dy="-18" result="up"/><feComposite in="SourceAlpha" in2="up" operator="out" result="be"/>
+  <feGaussianBlur in="be" stdDeviation="14" result="beb"/>
+  <feFlood flood-color="#5aa8ff" flood-opacity=".55"/><feComposite in2="beb" operator="in"/><feComposite in2="SourceAlpha" operator="in" result="shade"/>
+  <feOffset in="SourceAlpha" dy="8" result="dn"/><feComposite in="SourceAlpha" in2="dn" operator="out" result="te"/>
+  <feGaussianBlur in="te" stdDeviation="3" result="teb"/><feFlood flood-color="#fff"/><feComposite in2="teb" operator="in"/><feComposite in2="SourceAlpha" operator="in" result="lip"/>
+  <feMerge><feMergeNode in="drop"/><feMergeNode in="SourceGraphic"/><feMergeNode in="shade"/><feMergeNode in="lip"/></feMerge>
+</filter>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/><line x1="512" y1="300" x2="512" y2="228" stroke="#fff" stroke-width="18" stroke-linecap="round" filter="url(#bot)"/>
+<circle cx="512" cy="214" r="30" fill="#ffd23f" filter="url(#drop)"/>
+<g filter="url(#bot)" fill="#fff">
+  <rect x="372" y="716" width="80" height="66" rx="30"/><rect x="572" y="716" width="80" height="66" rx="30"/>
+  <rect x="312" y="532" width="400" height="200" rx="72"/>
+  <rect x="282" y="290" width="460" height="228" rx="86"/>
+</g>
+<ellipse cx="440" cy="398" rx="28" ry="38" fill="#0b0712"/><ellipse cx="584" cy="398" rx="28" ry="38" fill="#0b0712"/>
+<circle cx="432" cy="386" r="9" fill="#fff"/><circle cx="576" cy="386" r="9" fill="#fff"/>
+<path d="M 488 450 Q 512 474 536 450" fill="none" stroke="#0b0712" stroke-width="12" stroke-linecap="round"/>
+<ellipse cx="376" cy="450" rx="30" ry="18" fill="#7cc4ff" opacity=".55"/><ellipse cx="648" cy="450" rx="30" ry="18" fill="#7cc4ff" opacity=".55"/>
+<rect x="362" y="614" width="180" height="34" rx="17" fill="#cfe2ff"/>
+<circle cx="604" cy="631" r="16" fill="#2f7bff"/><circle cx="652" cy="631" r="16" fill="#2fd27a"/>
+<rect x="10" y="10" width="1004" height="1004" rx="219" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="10" filter="url(#rimBlur)"/>
+</svg>

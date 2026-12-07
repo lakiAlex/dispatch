@@ -102,7 +102,7 @@ cargo test
 | `src/components/Update.tsx` | The update button and panel, shared with Lookout, Cells and Patchy. `VITE_FAKE_UPDATE=1 pnpm tauri dev` shows a made-up update. |
 | `src/components/` | Interface |
 | `src/icons/` | File icon sets |
-| `src-tauri/icons/` | App icon. `build-icon.sh` rebuilds the macOS 26 icon. |
+| `src-tauri/icons/` | App icon. `icon.svg` is the artwork and `build-icon.sh` rebuilds every icon file from it. |
 
 ## Data
 
