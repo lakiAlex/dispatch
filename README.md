@@ -1,4 +1,4 @@
-<h1><img src="docs/icon.png" width="44" height="47" align="absmiddle" alt=""> Dispatch</h1>
+<h1><img src="docs/app-icon.png" width="44" height="47" align="absmiddle" alt=""> Dispatch</h1>
 
 Dispatch is a fast, lightweight, open-source SFTP and FTP client for macOS. Browse local and remote files side by side, manage transfers with a built-in queue, and import your saved connections from FileZilla and Cyberduck in one click.
 
